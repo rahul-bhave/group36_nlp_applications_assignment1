@@ -1,0 +1,29 @@
+id,category,input,expected
+D01,non_word,I will recieve teh pakage tomorow.,I will receive the package tomorrow.
+D02,non_word,I definately beleive the goverment should adress this.,I definitely believe the government should address this.
+D03,non_word,He has a fone and a nife.,He has a phone and a knife.
+D04,non_word,The libary is closed on Sunday.,The library is closed on Sunday.
+D05,non_word,She bought a new dres for the party.,She bought a new dress for the party.
+D06,non_word,We need more informaton about the product.,We need more information about the product.
+D07,real_word,Their is a problem with the printer.,There is a problem with the printer.
+D08,real_word,She went too the market to buy some fruit.,She went to the market to buy some fruit.
+D09,real_word,The whether is nice today.,The weather is nice today.
+D10,real_word,He is taller then his brother.,He is taller than his brother.
+D11,real_word,You are going to loose the game.,You are going to lose the game.
+D12,real_word,I want a peace of cake.,I want a piece of cake.
+D13,real_word,The letter was sent form the office.,The letter was sent from the office.
+D14,real_word,It was a quite night.,It was a quiet night.
+D15,real_word,We need to discus the plan.,We need to discuss the plan.
+D16,proper_domain,Please send the invoice to Rahul Bhave at IBM before Friday.,Please send the invoice to Rahul Bhave at IBM before Friday.
+D17,proper_domain,We deployed the microservice on Kubernetes using Docker.,We deployed the microservice on Kubernetes using Docker.
+D18,proper_domain,The patient was given paracetamol and metformin.,The patient was given paracetamol and metformin.
+D19,proper_domain,Zomato delivers food in Pune.,Zomato delivers food in Pune.
+D20,proper_domain,Anjali works at Wipro in Hyderabad.,Anjali works at Wipro in Hyderabad.
+D21,correct,The cat sat on the mat.,The cat sat on the mat.
+D22,correct,The server was booked for maintenance.,The server was booked for maintenance.
+D23,correct,He looked at the form and signed it.,He looked at the form and signed it.
+D24,correct,I think the new road is better than the old one.,I think the new road is better than the old one.
+D25,correct,They were there for two weeks.,They were there for two weeks.
+D26,correct,The principal spoke to the whole school.,The principal spoke to the whole school.
+D27,ambiguous,He opened the dor and walked in.,He opened the door and walked in.
+D28,ambiguous,She read the bok last night.,She read the book last night.

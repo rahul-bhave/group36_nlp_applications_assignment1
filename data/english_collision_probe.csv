@@ -1,0 +1,7 @@
+id,category,input,expected
+P01,collision,I parked the kar outside the office.,I parked the car outside the office.
+P02,collision,Please tak a seat near the window.,Please take a seat near the window.
+P03,collision,He kam home late last night.,He came home late last night.
+P04,collision,We hai a meeting at noon.,We have a meeting at noon.
+P05,collision,I will de the report tomorrow.,I will do the report tomorrow.
+P06,collision,Tum on the lights please.,Turn on the lights please.

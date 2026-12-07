@@ -1,0 +1,62 @@
+# Real-word confusion sets: words commonly typed in place of one another.
+# Each line is one set; every member is a candidate replacement for the others.
+their there
+then than
+to too two
+its it's
+your you're
+affect effect
+accept except
+weather whether
+piece peace
+loose lose
+quiet quite
+form from
+principal principle
+desert dessert
+advice advise
+brake break
+hear here
+know no
+knew new
+right write
+whole hole
+week weak
+meet meat
+plain plane
+passed past
+through threw
+were where
+which witch
+of off
+by buy bye
+see sea
+son sun
+one won
+for four
+our hour
+bear bare
+steal steel
+stationary stationery
+complement compliment
+council counsel
+sight site cite
+board bored
+waist waste
+wait weight
+mail male
+sale sail
+tail tale
+road rode
+dear deer
+fair fare
+flour flower
+allowed aloud
+lead led
+that than
+them then
+thing think
+trail trial
+diary dairy
+angel angle
+causal casual

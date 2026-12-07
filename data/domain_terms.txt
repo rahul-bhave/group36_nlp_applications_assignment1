@@ -1,0 +1,29 @@
+# Domain-specific terminology that must never be "corrected".
+# One term per line, case-insensitive. Lines starting with # are comments.
+# --- software / data / AI ---
+api apis backend frontend middleware microservice microservices kubernetes docker dockerfile
+devops mlops github gitlab git repo repos linux ubuntu postgres postgresql mysql mongodb redis
+nosql sql json yaml xml html css javascript typescript nodejs flask django pytorch tensorflow
+keras numpy pandas sklearn scikit nltk spacy tokenizer tokenization tokenize tokenized lemmatization
+lemmatizer stemmer embedding embeddings transformer transformers bert roberta gpt llm llms chatbot chatbots
+dataset datasets dataframe metadata hyperparameter hyperparameters backpropagation overfitting
+underfitting regularization softmax relu lstm gru cnn rnn ngram ngrams bigram bigrams unigram unigrams
+trigram trigrams corpus corpora perplexity pretrained finetune finetuning finetuned serverless
+cloud aws azure gcp lambda endpoint endpoints webhook webhooks oauth login logout username
+password passwords email emails inbox website websites webpage online offline internet intranet
+wifi bluetooth smartphone smartphones laptop laptops desktop app apps blog blogs podcast upload
+uploads uploaded download downloads downloaded plugin plugins config configs async sync runtime
+debug debugging debugger refactor refactoring codebase namespace boolean integer localhost
+url urls http https tcp udp dns vpn ssl tls ssh cpu gpu gpus ram ssd usb iot erp crm saas paas
+snowflake pyspark spark hadoop kafka airflow databricks watsonx jupyter colab notebook notebooks
+dashboard dashboards analytics workflow workflows scalable scalability latency throughput
+# --- business / finance ---
+ebitda fintech blockchain cryptocurrency bitcoin kyc gst upi neft rtgs imps emi invoice invoices
+invoicing onboarding offboarding stakeholder stakeholders roadmap deliverable deliverables kpi kpis
+okr okrs sla slas roi b2b b2c ecommerce startup startups outsourcing payroll reimbursement
+# --- medical ---
+paracetamol ibuprofen amoxicillin metformin atorvastatin insulin hypertension hypoglycemia
+hyperglycemia tachycardia bradycardia arrhythmia echocardiogram electrocardiogram ecg mri ct
+biopsy chemotherapy radiotherapy immunotherapy oncology cardiology neurology dermatology
+pathology hematology hemoglobin cholesterol triglycerides glucose antibiotic antibiotics
+antiviral vaccine vaccines vaccination telemedicine outpatient inpatient covid coronavirus

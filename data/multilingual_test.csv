@@ -1,0 +1,26 @@
+id,category,input,expected
+M01,hindi_only,मैं कल बाजार जाऊँगा।,मैं कल बाजार जाऊँगा।
+M02,hindi_only,आपका ऑर्डर कल तक पहुँच जाएगा।,आपका ऑर्डर कल तक पहुँच जाएगा।
+M03,hindi_only,कृपया अपना पासवर्ड किसी को न बताएं।,कृपया अपना पासवर्ड किसी को न बताएं।
+M04,hindi_only,मुझे आपकी सहायता की आवशयकता है।,मुझे आपकी सहायता की आवश्यकता है।
+M05,hindi_only,हमारी टीम जल्द ही आपसे संपरक करेगी।,हमारी टीम जल्द ही आपसे संपर्क करेगी।
+M06,code_mixed,Mera order abhi tak delivr nahi hua hai.,Mera order abhi tak deliver nahi hua hai.
+M07,code_mixed,Please mera refund jaldi procss kar do.,Please mera refund jaldi process kar do.
+M08,code_mixed,"Kal meeting hai, so please recieve the documents before lunch.","Kal meeting hai, so please receive the documents before lunch."
+M09,code_mixed,"Aapka pasword reset ho gaya hai, please check your email.","Aapka password reset ho gaya hai, please check your email."
+M10,code_mixed,"मेरा payment fail हो गया, please chek my account.","मेरा payment fail हो गया, please check my account."
+M11,code_mixed,Customer ne bola ki product kharab hai and he wants a replacment.,Customer ne bola ki product kharab hai and he wants a replacement.
+M12,transliteration,Mujhe nahin pata ki order kahan hai.,Mujhe nahin pata ki order kahan hai.
+M13,transliteration,Mujhe nahi pata ki order kaha hai.,Mujhe nahi pata ki order kaha hai.
+M14,transliteration,ज़रूरी सूचना: आपका बिल तैयार है।,ज़रूरी सूचना: आपका बिल तैयार है।
+M15,transliteration,जरूरी सूचना: आपका बिल तैयार है।,जरूरी सूचना: आपका बिल तैयार है।
+M16,transliteration,"Dhanyavaad, aapki shikayat darj kar li gayi hai.","Dhanyavaad, aapki shikayat darj kar li gayi hai."
+M17,ambiguous,Main kal office aaunga.,Main kal office aaunga.
+M18,ambiguous,The main reason for the delay is the wether.,The main reason for the delay is the weather.
+M19,ambiguous,Yeh to bahut accha hai.,Yeh to bahut accha hai.
+M20,ambiguous,Woh log kal office mein the.,Woh log kal office mein the.
+M21,ambiguous,"Bus ek minute, I am checking your accont.","Bus ek minute, I am checking your account."
+M22,ambiguous,Door se dekhne par sab theek lagta hai.,Door se dekhne par sab theek lagta hai.
+M23,correct_multilingual,"Thank you, aapka din shubh ho.","Thank you, aapka din shubh ho."
+M24,correct_multilingual,Hamari team aapko jaldi call karegi.,Hamari team aapko jaldi call karegi.
+M25,correct_multilingual,आपका refund तीन दिन में process हो जाएगा।,आपका refund तीन दिन में process हो जाएगा।

@@ -1,0 +1,38 @@
+id,category,input,expected
+E01,non_word,The manager aproved the budget for next year.,The manager approved the budget for next year.
+E02,non_word,She recieved a letter from the bank yesterday.,She received a letter from the bank yesterday.
+E03,non_word,Our team will finsh the project by Monday.,Our team will finish the project by Monday.
+E04,non_word,The childern were playing in the garden.,The children were playing in the garden.
+E05,non_word,He forgot his pasword and could not open the account.,He forgot his password and could not open the account.
+E06,non_word,It is importnat to drink enough water.,It is important to drink enough water.
+E07,real_word,I do not know weather he will come to the meeting.,I do not know whether he will come to the meeting.
+E08,real_word,They left there bags at the station.,They left their bags at the station.
+E09,real_word,She is much older then her sister.,She is much older than her sister.
+E10,real_word,Please except my apologies for the delay.,Please accept my apologies for the delay.
+E11,real_word,The dog wagged it's tail happily.,The dog wagged its tail happily.
+E12,real_word,We walked threw the park after dinner.,We walked through the park after dinner.
+E13,multiple,Teh studnets submited their assignments late.,The students submitted their assignments late.
+E14,multiple,I beleive the wether will improove tomorow.,I believe the weather will improve tomorrow.
+E15,multiple,Pleese chek the adress befor sending the parcel.,Please check the address before sending the parcel.
+E16,multiple,The comittee has recieved yuor aplication.,The committee has received your application.
+E17,multiple,He dose not no the anser to the question.,He does not know the answer to the question.
+E18,multiple,Thier flight was delayd becuase of bad whether.,Their flight was delayed because of bad weather.
+E19,proper_domain,Priya Deshmukh joined Infosys in Bengaluru last month.,Priya Deshmukh joined Infosys in Bengaluru last month.
+E20,proper_domain,The API returns JSON data from the PostgreSQL database.,The API returns JSON data from the PostgreSQL database.
+E21,proper_domain,Dr. Venkataraman prescribed amoxicillin and ibuprofen for the infection.,Dr. Venkataraman prescribed amoxicillin and ibuprofen for the infection.
+E22,proper_domain,We migrated the Snowflake tables to PySpark on AWS.,We migrated the Snowflake tables to PySpark on AWS.
+E23,proper_domain,Sundar Pichai spoke about Kubernetes at the confrence.,Sundar Pichai spoke about Kubernetes at the conference.
+E24,proper_domain,The NASA engineers tested the firmware on the Raspberry Pi.,The NASA engineers tested the firmware on the Raspberry Pi.
+E25,ambiguous,She poured the watr into the glass.,She poured the water into the glass.
+E26,ambiguous,He drove the caar to the office.,He drove the car to the office.
+E27,ambiguous,The teacher asked us to raed the chapter.,The teacher asked us to read the chapter.
+E28,ambiguous,I ate a sandwich for lnch.,I ate a sandwich for lunch.
+E29,ambiguous,The farmer planted the sead in the soil.,The farmer planted the seed in the soil.
+E30,ambiguous,We sat on the bech and watched the waves.,We sat on the beach and watched the waves.
+E31,ambiguous,He put the monye in the bank.,He put the money in the bank.
+E32,correct,The quarterly report was submitted on time.,The quarterly report was submitted on time.
+E33,correct,"Their house is over there, and they're very proud of it.","Their house is over there, and they're very proud of it."
+E34,correct,She has lived in Pune for ten years.,She has lived in Pune for ten years.
+E35,correct,It is too late to go to the market now.,It is too late to go to the market now.
+E36,correct,"The weather was fine, so we decided to walk.","The weather was fine, so we decided to walk."
+E37,correct,He would rather read a book than watch television.,He would rather read a book than watch television.

@@ -1,0 +1,34 @@
+# Common Hindi words in Roman script (Hinglish), one or more per line.
+# Used by the word-level language identifier (Task B enhancement).
+# Spelling variants are matched through a normalised key (aa->a, ee->i, oo->u,
+# final nasal -n dropped), so "nahin"/"nahi"/"nahee" all match "nahi".
+# --- pronouns / determiners ---
+main mai mein hum ham tum aap tu woh wo voh vo yeh ye yah vah ve mera meri mere hamara hamari hamare
+tumhara tumhari tumhare aapka aapki aapke uska uski uske unka unki unke iska iski iske inka inki inke
+mujhe mujhko tumhe tumko aapko use usko unhe unko ise isko inhe inko humko hame hamein apna apni apne
+kaun kya kyun kyon kaise kaisa kaisi kab kahan kaha kidhar kitna kitni kitne koi kuch kuchh sab sabhi
+is us in un jo jis jin khud
+# --- postpositions / particles / conjunctions ---
+ka ki ke ko se par pe tak liye saath sath bina baad pehle pahle upar neeche niche andar bahar paas
+aur ya lekin magar par kyunki kyonki isliye agar to toh phir fir bhi hi na nahi nahin mat haan han ji
+ab abhi tab jab kabhi hamesha aaj kal parso roz jaldi der turant
+# --- verbs (be, do, go, come, give, take, say, see, get) ---
+hai hain hun hoon ho tha thi the hoga hogi honge hua hui hue hona
+kar karo karna karta karti karte kiya kiye ki karenge karega karegi karunga karungi kijiye kardo
+ja jao jana jata jati jate gaya gayi gaye jaunga jaungi jayega jayegi jayenge
+aa aao aana aata aati aate aaya aayi aaye aaunga aaungi aayega aayegi aayenge
+de do dena deta deti dete diya diye di dunga dungi dega degi denge dijiye
+le lo lena leta leti lete liya liye li lunga lungi lega legi lenge lijiye
+bol bolo bolna bola boli bole kaha kahi kahe kehna keh raha rahi rahe
+dekh dekho dekhna dekha dekhi dekhe dekhne sun suno sunna suna
+mil milo milna mila mili mile milega milegi lag lagta lagti lagte laga lagi
+pata chahiye sakta sakti sakte paya payi bata batao bataya batana samajh samjha
+bhej bhejo bhejna bheja bheji ruk ruko chal chalo chalna chala kharid kharida
+# --- common nouns / adjectives / adverbs ---
+log aadmi aurat bachcha bachche ghar kaam naam din raat samay waqt paisa paise rupaye rupay
+baat cheez jagah taraf tarah shikayat darj samasya madad sahayata jankari suchna
+accha acha achha achhi bura kharab theek thik sahi galat bahut bohot zyada jyada kam thoda thodi
+bada badi bade chhota chhoti naya nayi naye purana purani zaroori jaruri mushkil aasan
+ek do teen char paanch chhe saat aath nau das
+dhanyavaad dhanyavad shukriya namaste namaskar kripya maaf maafi shubh bus bas door dur
+bhai behen dost sir madam sahab saheb yaar
