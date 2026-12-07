@@ -1,0 +1,29 @@
+id,category,input,expected,baseline_output,baseline_exact,proposed_output,proposed_exact,proposed_token_outcomes
+D01,non_word,I will recieve teh pakage tomorow.,I will receive the package tomorrow.,I will relieve ten package tomorrow.,False,I will receive the package tomorrow.,True,recieve->receive [corrected]; teh->the [corrected]; pakage->package [corrected]; tomorow->tomorrow [corrected]
+D02,non_word,I definately beleive the goverment should adress this.,I definitely believe the government should address this.,I definitely belive the government should dress this.,False,I definitely believe the government should address this.,True,definately->definitely [corrected]; beleive->believe [corrected]; goverment->government [corrected]; adress->address [corrected]
+D03,non_word,He has a fone and a nife.,He has a phone and a knife.,He has a one and a nife.,False,He has a fine and a life.,False,fone->fine [wrong correction]; nife->life [wrong correction]
+D04,non_word,The libary is closed on Sunday.,The library is closed on Sunday.,The library is closed on Sunday.,True,The library is closed on Sunday.,True,libary->library [corrected]
+D05,non_word,She bought a new dres for the party.,She bought a new dress for the party.,She bought a new does for the party.,False,She bought a new dress for the party.,True,dres->dress [corrected]
+D06,non_word,We need more informaton about the product.,We need more information about the product.,We need more information about the product.,True,We need more information about the product.,True,informaton->information [corrected]
+D07,real_word,Their is a problem with the printer.,There is a problem with the printer.,Their is a problem with the printer.,False,There is a problem with the printer.,True,Their->There [corrected]
+D08,real_word,She went too the market to buy some fruit.,She went to the market to buy some fruit.,She went too the market to buy some fruit.,False,She went to the market to buy some fruit.,True,too->to [corrected]
+D09,real_word,The whether is nice today.,The weather is nice today.,The whether is nice today.,False,The weather is nice today.,True,whether->weather [corrected]
+D10,real_word,He is taller then his brother.,He is taller than his brother.,He is taller then his brother.,False,He is taller than his brother.,True,then->than [corrected]
+D11,real_word,You are going to loose the game.,You are going to lose the game.,You are going to loose the game.,False,You are going to lose the game.,True,loose->lose [corrected]
+D12,real_word,I want a peace of cake.,I want a piece of cake.,I want a peace of cake.,False,I want a piece of cake.,True,peace->piece [corrected]
+D13,real_word,The letter was sent form the office.,The letter was sent from the office.,The letter was sent form the office.,False,The letter was sent from the office.,True,form->from [corrected]
+D14,real_word,It was a quite night.,It was a quiet night.,It was a quite night.,False,It was a quiet night.,True,quite->quiet [corrected]
+D15,real_word,We need to discus the plan.,We need to discuss the plan.,We need to discus the plan.,False,We need to discuss the plan.,True,discus->discuss [corrected]
+D16,proper_domain,Please send the invoice to Rahul Bhave at IBM before Friday.,Please send the invoice to Rahul Bhave at IBM before Friday.,Please send the invoice to Rahul Have at IBM before Friday.,False,Please send the invoice to Rahul Bhave at IBM before Friday.,True,
+D17,proper_domain,We deployed the microservice on Kubernetes using Docker.,We deployed the microservice on Kubernetes using Docker.,We deployed the microservice on Kubernetes using Docker.,True,We deployed the microservice on Kubernetes using Docker.,True,
+D18,proper_domain,The patient was given paracetamol and metformin.,The patient was given paracetamol and metformin.,The patient was given paracetamol and metformin.,True,The patient was given paracetamol and metformin.,True,
+D19,proper_domain,Zomato delivers food in Pune.,Zomato delivers food in Pune.,Tomato delivers food in June.,False,Zomato delivers food in Pune.,True,Zomato->Zomato [false flag (text unchanged)]
+D20,proper_domain,Anjali works at Wipro in Hyderabad.,Anjali works at Wipro in Hyderabad.,Annals works at Wire in Hyderabad.,False,Anjali works at Wipro in Hyderabad.,True,Anjali->Anjali [false flag (text unchanged)]
+D21,correct,The cat sat on the mat.,The cat sat on the mat.,The cat sat on the mat.,True,The cat sat on the mat.,True,
+D22,correct,The server was booked for maintenance.,The server was booked for maintenance.,The server was booked for maintenance.,True,The server was booked for maintenance.,True,
+D23,correct,He looked at the form and signed it.,He looked at the form and signed it.,He looked at the form and signed it.,True,He looked at the form and signed it.,True,
+D24,correct,I think the new road is better than the old one.,I think the new road is better than the old one.,I think the new road is better than the old one.,True,I think the new road is better than the old one.,True,
+D25,correct,They were there for two weeks.,They were there for two weeks.,They were there for two weeks.,True,They were there for two weeks.,True,
+D26,correct,The principal spoke to the whole school.,The principal spoke to the whole school.,The principal spoke to the whole school.,True,The principal spoke to the whole school.,True,
+D27,ambiguous,He opened the dor and walked in.,He opened the door and walked in.,He opened the dor and walked in.,False,He opened the door and walked in.,True,dor->door [corrected]
+D28,ambiguous,She read the bok last night.,She read the book last night.,She read the boy last night.,False,She read the book last night.,True,bok->book [corrected]

@@ -1,0 +1,318 @@
+{
+  "context_model": "ngram",
+  "multilingual": {
+    "before": {
+      "overall": {
+        "sentences": 25,
+        "tokens": 180,
+        "gold_errors": 10,
+        "tp": 10,
+        "fp": 70,
+        "fn": 0,
+        "precision": 0.125,
+        "recall": 1.0,
+        "f1": 0.2222,
+        "correction_accuracy": 0.6,
+        "top1_suggestion_accuracy": 0.6,
+        "false_corrections": 48,
+        "false_correction_rate": 0.2824,
+        "sentence_accuracy": 0.12
+      },
+      "by_category": {
+        "hindi_only": {
+          "sentences": 5,
+          "tokens": 30,
+          "gold_errors": 2,
+          "tp": 2,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.1053,
+          "recall": 1.0,
+          "f1": 0.1905,
+          "correction_accuracy": 0.0,
+          "top1_suggestion_accuracy": 0.0,
+          "false_corrections": 17,
+          "false_correction_rate": 0.6071,
+          "sentence_accuracy": 0.0
+        },
+        "code_mixed": {
+          "sentences": 6,
+          "tokens": 56,
+          "gold_errors": 6,
+          "tp": 6,
+          "fp": 15,
+          "fn": 0,
+          "precision": 0.2857,
+          "recall": 1.0,
+          "f1": 0.4444,
+          "correction_accuracy": 0.6667,
+          "top1_suggestion_accuracy": 0.6667,
+          "false_corrections": 9,
+          "false_correction_rate": 0.18,
+          "sentence_accuracy": 0.0
+        },
+        "transliteration": {
+          "sentences": 5,
+          "tokens": 34,
+          "gold_errors": 0,
+          "tp": 0,
+          "fp": 18,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 1.0,
+          "f1": 0.0,
+          "correction_accuracy": null,
+          "top1_suggestion_accuracy": null,
+          "false_corrections": 10,
+          "false_correction_rate": 0.2941,
+          "sentence_accuracy": 0.0
+        },
+        "ambiguous": {
+          "sentences": 6,
+          "tokens": 40,
+          "gold_errors": 2,
+          "tp": 2,
+          "fp": 12,
+          "fn": 0,
+          "precision": 0.1429,
+          "recall": 1.0,
+          "f1": 0.25,
+          "correction_accuracy": 1.0,
+          "top1_suggestion_accuracy": 1.0,
+          "false_corrections": 6,
+          "false_correction_rate": 0.1579,
+          "sentence_accuracy": 0.5
+        },
+        "correct_multilingual": {
+          "sentences": 3,
+          "tokens": 20,
+          "gold_errors": 0,
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 1.0,
+          "f1": 0.0,
+          "correction_accuracy": null,
+          "top1_suggestion_accuracy": null,
+          "false_corrections": 6,
+          "false_correction_rate": 0.3,
+          "sentence_accuracy": 0.0
+        }
+      }
+    },
+    "after": {
+      "overall": {
+        "sentences": 25,
+        "tokens": 180,
+        "gold_errors": 10,
+        "tp": 10,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091,
+        "correction_accuracy": 0.6,
+        "top1_suggestion_accuracy": 0.9,
+        "false_corrections": 1,
+        "false_correction_rate": 0.0059,
+        "sentence_accuracy": 0.8
+      },
+      "by_category": {
+        "hindi_only": {
+          "sentences": 5,
+          "tokens": 30,
+          "gold_errors": 2,
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "correction_accuracy": 0.0,
+          "top1_suggestion_accuracy": 1.0,
+          "false_corrections": 0,
+          "false_correction_rate": 0.0,
+          "sentence_accuracy": 0.6
+        },
+        "code_mixed": {
+          "sentences": 6,
+          "tokens": 56,
+          "gold_errors": 6,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "correction_accuracy": 0.6667,
+          "top1_suggestion_accuracy": 0.8333,
+          "false_corrections": 0,
+          "false_correction_rate": 0.0,
+          "sentence_accuracy": 0.6667
+        },
+        "transliteration": {
+          "sentences": 5,
+          "tokens": 34,
+          "gold_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "correction_accuracy": null,
+          "top1_suggestion_accuracy": null,
+          "false_corrections": 0,
+          "false_correction_rate": 0.0,
+          "sentence_accuracy": 1.0
+        },
+        "ambiguous": {
+          "sentences": 6,
+          "tokens": 40,
+          "gold_errors": 2,
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "correction_accuracy": 1.0,
+          "top1_suggestion_accuracy": 1.0,
+          "false_corrections": 1,
+          "false_correction_rate": 0.0263,
+          "sentence_accuracy": 0.8333
+        },
+        "correct_multilingual": {
+          "sentences": 3,
+          "tokens": 20,
+          "gold_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "correction_accuracy": null,
+          "top1_suggestion_accuracy": null,
+          "false_corrections": 0,
+          "false_correction_rate": 0.0,
+          "sentence_accuracy": 1.0
+        }
+      }
+    }
+  },
+  "english_regression": {
+    "enhancement_off": {
+      "sentences": 37,
+      "tokens": 296,
+      "gold_errors": 42,
+      "tp": 41,
+      "fp": 7,
+      "fn": 1,
+      "precision": 0.8542,
+      "recall": 0.9762,
+      "f1": 0.9111,
+      "correction_accuracy": 0.8571,
+      "top1_suggestion_accuracy": 0.9048,
+      "false_corrections": 5,
+      "false_correction_rate": 0.0197,
+      "sentence_accuracy": 0.7027
+    },
+    "enhancement_on": {
+      "sentences": 37,
+      "tokens": 296,
+      "gold_errors": 42,
+      "tp": 41,
+      "fp": 7,
+      "fn": 1,
+      "precision": 0.8542,
+      "recall": 0.9762,
+      "f1": 0.9111,
+      "correction_accuracy": 0.8571,
+      "top1_suggestion_accuracy": 0.9048,
+      "false_corrections": 5,
+      "false_correction_rate": 0.0197,
+      "sentence_accuracy": 0.7027
+    },
+    "changed_sentences": []
+  },
+  "collision_probe": {
+    "enhancement_off": {
+      "sentences": 6,
+      "tokens": 37,
+      "gold_errors": 6,
+      "tp": 4,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.8,
+      "recall": 0.6667,
+      "f1": 0.7273,
+      "correction_accuracy": 0.3333,
+      "top1_suggestion_accuracy": 0.3333,
+      "false_corrections": 0,
+      "false_correction_rate": 0.0,
+      "sentence_accuracy": 0.3333
+    },
+    "enhancement_on": {
+      "sentences": 6,
+      "tokens": 37,
+      "gold_errors": 6,
+      "tp": 2,
+      "fp": 1,
+      "fn": 4,
+      "precision": 0.6667,
+      "recall": 0.3333,
+      "f1": 0.4444,
+      "correction_accuracy": 0.1667,
+      "top1_suggestion_accuracy": 0.1667,
+      "false_corrections": 0,
+      "false_correction_rate": 0.0,
+      "sentence_accuracy": 0.1667
+    },
+    "sentences": [
+      {
+        "id": "P01",
+        "input": "I parked the kar outside the office.",
+        "expected": "I parked the car outside the office.",
+        "off": "I parked the car outside the office.",
+        "on": "I parked the kar outside the office."
+      },
+      {
+        "id": "P02",
+        "input": "Please tak a seat near the window.",
+        "expected": "Please take a seat near the window.",
+        "off": "Please take a seat near the window.",
+        "on": "Please take a seat near the window."
+      },
+      {
+        "id": "P03",
+        "input": "He kam home late last night.",
+        "expected": "He came home late last night.",
+        "off": "He kam home late last night.",
+        "on": "He kam home late last night."
+      },
+      {
+        "id": "P04",
+        "input": "We hai a meeting at noon.",
+        "expected": "We have a meeting at noon.",
+        "off": "We had a meeting at noon.",
+        "on": "We hai a meeting at noon."
+      },
+      {
+        "id": "P05",
+        "input": "I will de the report tomorrow.",
+        "expected": "I will do the report tomorrow.",
+        "off": "I will de the report tomorrow.",
+        "on": "I will de the report tomorrow."
+      },
+      {
+        "id": "P06",
+        "input": "Tum on the lights please.",
+        "expected": "Turn on the lights please.",
+        "off": "Sum on the lights please.",
+        "on": "Sum on the lights please."
+      }
+    ]
+  }
+}

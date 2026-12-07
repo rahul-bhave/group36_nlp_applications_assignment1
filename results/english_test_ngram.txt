@@ -1,0 +1,116 @@
+OVERALL (37 sentences, context model: ngram)
+metric                          baseline    proposed
+precision                          0.738       0.854
+recall                             0.738       0.976
+f1                                 0.738       0.911
+correction_accuracy                0.452       0.857
+top1_suggestion_accuracy           0.452       0.905
+false_correction_rate              0.028       0.020
+sentence_accuracy                  0.378       0.703
+TP / FP / FN                31 / 11 / 11  41 / 7 / 1
+
+category: non_word
+metric                          baseline    proposed
+precision                          1.000       1.000
+recall                             1.000       1.000
+f1                                 1.000       1.000
+correction_accuracy                0.667       0.833
+top1_suggestion_accuracy           0.667       0.833
+false_correction_rate              0.000       0.000
+sentence_accuracy                  0.667       0.833
+TP / FP / FN                   6 / 0 / 0   6 / 0 / 0
+
+category: real_word
+metric                          baseline    proposed
+precision                          0.000       0.833
+recall                             0.000       0.833
+f1                                 0.000       0.833
+correction_accuracy                0.000       0.667
+top1_suggestion_accuracy           0.000       0.833
+false_correction_rate              0.026       0.026
+sentence_accuracy                  0.000       0.500
+TP / FP / FN                   0 / 1 / 6   5 / 1 / 1
+
+category: multiple
+metric                          baseline    proposed
+precision                          1.000       1.000
+recall                             0.773       1.000
+f1                                 0.872       1.000
+correction_accuracy                0.500       0.955
+top1_suggestion_accuracy           0.500       1.000
+false_correction_rate              0.000       0.000
+sentence_accuracy                  0.000       0.833
+TP / FP / FN                  17 / 0 / 5  22 / 0 / 0
+
+category: proper_domain
+metric                          baseline    proposed
+precision                          0.100       0.167
+recall                             1.000       1.000
+f1                                 0.182       0.286
+correction_accuracy                1.000       1.000
+top1_suggestion_accuracy           1.000       1.000
+false_correction_rate              0.096       0.058
+sentence_accuracy                  0.333       0.500
+TP / FP / FN                   1 / 9 / 0   1 / 5 / 0
+
+category: ambiguous
+metric                          baseline    proposed
+precision                          1.000       1.000
+recall                             1.000       1.000
+f1                                 1.000       1.000
+correction_accuracy                0.429       0.714
+top1_suggestion_accuracy           0.429       0.714
+false_correction_rate              0.000       0.000
+sentence_accuracy                  0.429       0.714
+TP / FP / FN                   7 / 0 / 0   7 / 0 / 0
+
+category: correct
+metric                          baseline    proposed
+precision                          0.000       0.000
+recall                             1.000       1.000
+f1                                 0.000       0.000
+correction_accuracy                    -           -
+top1_suggestion_accuracy               -           -
+false_correction_rate              0.018       0.018
+sentence_accuracy                  0.833       0.833
+TP / FP / FN                   0 / 1 / 0   0 / 1 / 0
+
+Sentences the proposed checker did not get exactly right:
+  E05 [non_word] He forgot his pasword and could not open the account.
+      -> He forgot his sword and could not open the account.
+         'pasword': expected 'password', top suggestion 'sword', decision auto => wrong correction
+  E08 [real_word] They left there bags at the station.
+      -> They left there bags at the station.
+         'there': expected 'their', top suggestion 'their', decision suggest => detected, right suggestion not auto-applied
+  E10 [real_word] Please except my apologies for the delay.
+      -> Please except my apologies for the delay.
+         'except': expected 'accept', top suggestion '', decision - => missed
+  E11 [real_word] The dog wagged it's tail happily.
+      -> The dog waged its tail happily.
+         'wagged': expected 'wagged', top suggestion 'waged', decision auto => false correction
+         "it's": expected 'its', top suggestion 'its', decision auto => corrected
+  E15 [multiple] Pleese chek the adress befor sending the parcel.
+      -> Please chek the address before sending the parcel.
+         'Pleese': expected 'Please', top suggestion 'Please', decision auto => corrected
+         'chek': expected 'check', top suggestion 'check', decision keep => detected, right suggestion not auto-applied
+         'adress': expected 'address', top suggestion 'address', decision auto => corrected
+         'befor': expected 'before', top suggestion 'before', decision auto => corrected
+  E22 [proper_domain] We migrated the Snowflake tables to PySpark on AWS.
+      -> We migrate the Snowflake tables to PySpark on AWS.
+         'migrated': expected 'migrated', top suggestion 'migrate', decision auto => false correction
+  E23 [proper_domain] Sundar Pichai spoke about Kubernetes at the confrence.
+      -> Sunday Pichai spoke about Kubernetes at the conference.
+         'Sundar': expected 'Sundar', top suggestion 'Sunday', decision auto => false correction
+         'confrence': expected 'conference', top suggestion 'conference', decision auto => corrected
+  E24 [proper_domain] The NASA engineers tested the firmware on the Raspberry Pi.
+      -> The NASA engineers tested the firmer on the Raspberry Pi.
+         'firmware': expected 'firmware', top suggestion 'firmer', decision auto => false correction
+  E29 [ambiguous] The farmer planted the sead in the soil.
+      -> The farmer planted the sead in the soil.
+         'sead': expected 'seed', top suggestion 'said', decision suggest => detected, wrong suggestion
+  E30 [ambiguous] We sat on the bech and watched the waves.
+      -> We sat on the beech and watched the waves.
+         'bech': expected 'beach', top suggestion 'beech', decision auto => wrong correction
+  E37 [correct] He would rather read a book than watch television.
+      -> He would rather read a book that watch television.
+         'than': expected 'than', top suggestion 'that', decision auto => false correction

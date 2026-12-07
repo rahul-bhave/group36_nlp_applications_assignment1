@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Context-Aware Spell Checker</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>Context-Aware Spell Checker</h1>
+  <p>Finds non-word and real-word spelling errors, ranks corrections by spelling similarity and context, and explains every recommendation.</p>
+</header>
+
+<main>
+  <section class="card" id="input-card">
+    <label for="input" class="label">Text to check (one or more sentences)</label>
+    <textarea id="input" rows="5" spellcheck="false" placeholder="Type or paste text here…"></textarea>
+    <div class="row">
+      <div class="options">
+        <span>Context model: n-gram language model (offline)</span>
+        <label class="check"><input type="checkbox" id="multilingual"> Hindi / code-mixed support (Task B)</label>
+      </div>
+      <div class="buttons">
+        <button id="sample" class="ghost" type="button">Load example</button>
+        <button id="check" type="button">Check spelling</button>
+      </div>
+    </div>
+    <p id="message" class="message" role="status"></p>
+  </section>
+
+  <section class="card" id="dictionary-card">
+    <div class="card-head">
+      <h2>Personal dictionary</h2>
+      <form id="dict-form" class="buttons" autocomplete="off">
+        <label class="sr-only" for="dict-word">Word to add</label>
+        <input id="dict-word" type="text" maxlength="40" placeholder="Add a word, e.g. mein" spellcheck="false">
+        <button type="submit" class="ghost">Add word</button>
+      </form>
+    </div>
+    <p class="hint">Words added here are treated as correct: they are never flagged or changed. The list is saved on the server.</p>
+    <div id="dict-list" class="legend"></div>
+    <p id="dict-message" class="message" role="status"></p>
+  </section>
+
+  <section id="results" hidden>
+    <div class="grid">
+      <div class="card">
+        <div class="card-head">
+          <h2>Review</h2>
+          <div class="legend">
+            <span class="chip nonword">non-word</span>
+            <span class="chip realword">real-word</span>
+            <span class="chip retained">retained</span>
+            <span class="chip fixed">applied</span>
+            <span class="chip protected">protected</span>
+          </div>
+        </div>
+        <p class="hint">Click a highlighted word to see the candidates and the reason.</p>
+        <div id="review" class="textbox review" aria-live="polite"></div>
+        <div class="row">
+          <span id="summary" class="summary"></span>
+          <div class="buttons">
+            <button id="accept-all" class="ghost" type="button">Accept all recommendations</button>
+            <button id="reject-all" class="ghost" type="button">Reject all</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="detail">
+        <h2>Suggestion</h2>
+        <div id="detail-body"><p class="hint">Select a highlighted word.</p></div>
+      </div>
+    </div>
+
+    <div class="grid two">
+      <div class="card">
+        <h2>Original text</h2>
+        <div id="original" class="textbox"></div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <h2>Corrected text</h2>
+          <div class="buttons">
+            <button id="copy" class="ghost" type="button">Copy</button>
+            <button id="confirm" type="button">Confirm final text</button>
+          </div>
+        </div>
+        <div id="corrected" class="textbox"></div>
+        <details>
+          <summary>Baseline output (dictionary + edit distance only)</summary>
+          <div id="baseline" class="textbox muted"></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>NLP Applications – Assignment 1 · Flask backend · HTML and JavaScript front end</footer>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

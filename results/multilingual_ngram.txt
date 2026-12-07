@@ -1,0 +1,199 @@
+MULTILINGUAL DATASET (25 sentences, context model: ngram)
+metric                          before     after
+precision                        0.125     0.833
+recall                           1.000     1.000
+f1                               0.222     0.909
+correction_accuracy              0.600     0.600
+top1_suggestion_accuracy         0.600     0.900
+false_correction_rate            0.282     0.006
+sentence_accuracy                0.120     0.800
+TP / FP / FN                   10/70/0    10/2/0
+false corrections                   48         1
+
+category: hindi_only
+metric                          before     after
+precision                        0.105     0.667
+recall                           1.000     1.000
+f1                               0.191     0.800
+correction_accuracy              0.000     0.000
+top1_suggestion_accuracy         0.000     1.000
+false_correction_rate            0.607     0.000
+sentence_accuracy                0.000     0.600
+TP / FP / FN                    2/17/0     2/1/0
+false corrections                   17         0
+
+category: code_mixed
+metric                          before     after
+precision                        0.286     1.000
+recall                           1.000     1.000
+f1                               0.444     1.000
+correction_accuracy              0.667     0.667
+top1_suggestion_accuracy         0.667     0.833
+false_correction_rate            0.180     0.000
+sentence_accuracy                0.000     0.667
+TP / FP / FN                    6/15/0     6/0/0
+false corrections                    9         0
+
+category: transliteration
+metric                          before     after
+precision                        0.000     1.000
+recall                           1.000     1.000
+f1                               0.000     1.000
+correction_accuracy                  -         -
+top1_suggestion_accuracy             -         -
+false_correction_rate            0.294     0.000
+sentence_accuracy                0.000     1.000
+TP / FP / FN                    0/18/0     0/0/0
+false corrections                   10         0
+
+category: ambiguous
+metric                          before     after
+precision                        0.143     0.667
+recall                           1.000     1.000
+f1                               0.250     0.800
+correction_accuracy              1.000     1.000
+top1_suggestion_accuracy         1.000     1.000
+false_correction_rate            0.158     0.026
+sentence_accuracy                0.500     0.833
+TP / FP / FN                    2/12/0     2/1/0
+false corrections                    6         1
+
+category: correct_multilingual
+metric                          before     after
+precision                        0.000     1.000
+recall                           1.000     1.000
+f1                               0.000     1.000
+correction_accuracy                  -         -
+top1_suggestion_accuracy             -         -
+false_correction_rate            0.300     0.000
+sentence_accuracy                0.000     1.000
+TP / FP / FN                     0/8/0     0/0/0
+false corrections                    6         0
+
+ENGLISH TEST SET - regression check (enhancement off vs on)
+metric                          before     after
+precision                        0.854     0.854
+recall                           0.976     0.976
+f1                               0.911     0.911
+correction_accuracy              0.857     0.857
+top1_suggestion_accuracy         0.905     0.905
+false_correction_rate            0.020     0.020
+sentence_accuracy                0.703     0.703
+TP / FP / FN                    41/7/1    41/7/1
+false corrections                    5         5
+
+English sentences whose result changed with the enhancement on: none
+COLLISION PROBE - English typos that are valid romanised Hindi words (enhancement off vs on)
+metric                          before     after
+precision                        0.800     0.667
+recall                           0.667     0.333
+f1                               0.727     0.444
+correction_accuracy              0.333     0.167
+top1_suggestion_accuracy         0.333     0.167
+false_correction_rate            0.000     0.000
+sentence_accuracy                0.333     0.167
+TP / FP / FN                     4/1/2     2/1/4
+false corrections                    0         0
+
+  P01 I parked the kar outside the office.
+      off: I parked the car outside the office.
+      on : I parked the kar outside the office.
+  P02 Please tak a seat near the window.
+      off: Please take a seat near the window.
+      on : Please take a seat near the window.
+  P03 He kam home late last night.
+      off: He kam home late last night.
+      on : He kam home late last night.
+  P04 We hai a meeting at noon.
+      off: We had a meeting at noon.
+      on : We hai a meeting at noon.
+  P05 I will de the report tomorrow.
+      off: I will de the report tomorrow.
+      on : I will de the report tomorrow.
+  P06 Tum on the lights please.
+      off: Sum on the lights please.
+      on : Sum on the lights please.
+
+BEFORE: token-level failures
+  M01 'कल' -> final 'e' (top 'e', auto) : false correction
+  M02 'आपका' -> final 'eा' (top 'e', auto) : false correction
+  M02 'ऑर्डर' -> final 'e्e' (top 'e', auto) : false correction
+  M02 'कल' -> final 'e' (top 'e', auto) : false correction
+  M02 'तक' -> final 'e' (top 'e', auto) : false correction
+  M02 'पहुँच' -> final 'eुँच' (top 'e', auto) : false correction
+  M02 'जाएगा' -> final 'जाeा' (top 'e', auto) : false correction
+  M03 'कृपया' -> final 'कृeा' (top 'e', auto) : false correction
+  M03 'अपना' -> final 'eा' (top 'e', auto) : false correction
+  M03 'पासवर्ड' -> final 'पाe्ड' (top 'e', auto) : false correction
+  M03 'बताएं' -> final 'eाएं' (top 'e', auto) : false correction
+  M04 'आपकी' -> final 'eी' (top 'e', auto) : false correction
+  M04 'सहायता' -> final 'eाeा' (top 'e', auto) : false correction
+  M04 'आवशयकता' -> final 'आवशयकता' (top '', keep) : detected, wrong suggestion
+  M05 'हमारी' -> final 'eारी' (top 'e', auto) : false correction
+  M05 'जल्द' -> final 'e्द' (top 'e', auto) : false correction
+  M05 'आपसे' -> final 'eे' (top 'e', auto) : false correction
+  M05 'संपरक' -> final 'संe' (top 'e', auto) : wrong correction
+  M05 'करेगी' -> final 'eेगी' (top 'e', auto) : false correction
+  M06 'Mera' -> final 'Mere' (top 'Mere', auto) : false correction
+  M06 'abhi' -> final 'af' (top 'af', auto) : false correction
+  M06 'nahi' -> final 'nahi' (top 'name', suggest) : false flag (text unchanged)
+  M06 'hai' -> final 'hai' (top 'had', suggest) : false flag (text unchanged)
+  M07 'mera' -> final 'mera' (top 'her', suggest) : false flag (text unchanged)
+  M07 'jaldi' -> final 'saudi' (top 'saudi', auto) : false correction
+  M07 'procss' -> final 'press' (top 'press', auto) : wrong correction
+  M07 'kar' -> final 'for' (top 'for', auto) : false correction
+  M08 'Kal' -> final 'A' (top 'A', auto) : false correction
+  M08 'hai' -> final 'had' (top 'had', auto) : false correction
+  M09 'Aapka' -> final 'Aapka' (top 'Papa', suggest) : false flag (text unchanged)
+  M09 'gaya' -> final 'gaya' (top 'guy', suggest) : false flag (text unchanged)
+  M09 'hai' -> final 'ha' (top 'ha', auto) : false correction
+  M10 'गया' -> final 'eा' (top 'e', auto) : false correction
+  M10 'chek' -> final 'her' (top 'her', auto) : wrong correction
+  M11 'kharab' -> final 'arab' (top 'arab', auto) : false correction
+  M11 'hai' -> final 'hai' (top 'he', suggest) : false flag (text unchanged)
+  M12 'Mujhe' -> final 'Much' (top 'Much', auto) : false correction
+  M12 'nahin' -> final 'nahin' (top 'pain', suggest) : false flag (text unchanged)
+  M12 'hai' -> final 'said' (top 'said', auto) : false correction
+  M13 'Mujhe' -> final 'Much' (top 'Much', auto) : false correction
+  M13 'nahi' -> final 'nahi' (top 'new', suggest) : false flag (text unchanged)
+  M13 'hai' -> final 'hai' (top 'had', suggest) : false flag (text unchanged)
+  M14 'सूचना' -> final 'सूeा' (top 'e', auto) : false correction
+  M14 'आपका' -> final 'eा' (top 'e', auto) : false correction
+  M15 'जरूरी' -> final 'eूरी' (top 'e', auto) : false correction
+  M15 'सूचना' -> final 'सूeा' (top 'e', auto) : false correction
+  M15 'आपका' -> final 'eा' (top 'e', auto) : false correction
+  M16 'Dhanyavaad' -> final 'Dhanyavaad' (top '', keep) : false flag (text unchanged)
+  M16 'aapki' -> final 'api' (top 'api', auto) : false correction
+  M16 'shikayat' -> final 'shikayat' (top '', keep) : false flag (text unchanged)
+  M16 'darj' -> final 'darj' (top 'dark', suggest) : false flag (text unchanged)
+  M16 'kar' -> final 'kar' (top 'hair', suggest) : false flag (text unchanged)
+  M16 'gayi' -> final 'gayi' (top 'guy', suggest) : false flag (text unchanged)
+  M16 'hai' -> final 'ha' (top 'ha', auto) : false correction
+  M17 'kal' -> final 'kal' (top 'an', suggest) : false flag (text unchanged)
+  M17 'aaunga' -> final 'aaunga' (top 'kaunda', suggest) : false flag (text unchanged)
+  M19 'Yeh' -> final 'Yeh' (top 'You', suggest) : false flag (text unchanged)
+  M19 'accha' -> final 'accha' (top 'asa', suggest) : false flag (text unchanged)
+  M19 'hai' -> final 'hai' (top 'i', suggest) : false flag (text unchanged)
+  M20 'Woh' -> final 'Woh' (top 'Who', suggest) : false flag (text unchanged)
+  M20 'kal' -> final 'was' (top 'was', auto) : false correction
+  M20 'mein' -> final 'mean' (top 'mean', auto) : false correction
+  M21 'ek' -> final 'ec' (top 'ec', auto) : false correction
+  M22 'dekhne' -> final 'define' (top 'define', auto) : false correction
+  M22 'lagta' -> final 'last' (top 'last', auto) : false correction
+  M22 'hai' -> final 'he' (top 'he', auto) : false correction
+  M23 'aapka' -> final 'papa' (top 'papa', auto) : false correction
+  M23 'shubh' -> final 'such' (top 'such', auto) : false correction
+  M24 'Hamari' -> final 'Hamari' (top 'Hammer', suggest) : false flag (text unchanged)
+  M24 'aapko' -> final 'aapko' (top 'apex', suggest) : false flag (text unchanged)
+  M24 'jaldi' -> final 'saudi' (top 'saudi', auto) : false correction
+  M24 'karegi' -> final 'cargo' (top 'cargo', auto) : false correction
+  M25 'आपका' -> final 'eा' (top 'e', auto) : false correction
+  M25 'जाएगा' -> final 'जाeा' (top 'e', auto) : false correction
+
+AFTER: token-level failures
+  M04 'आवशयकता' -> final 'आवशयकता' (top 'आवश्यकता', suggest) : detected, right suggestion not auto-applied
+  M05 'आपसे' -> final 'आपसे' (top 'आपके', suggest) : false flag (text unchanged)
+  M05 'संपरक' -> final 'संपरक' (top 'संपर्क', suggest) : detected, right suggestion not auto-applied
+  M07 'procss' -> final 'procss' (top 'process', suggest) : detected, right suggestion not auto-applied
+  M10 'chek' -> final 'her' (top 'her', auto) : wrong correction
+  M20 'mein' -> final 'mean' (top 'mean', auto) : false correction

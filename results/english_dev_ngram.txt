@@ -1,0 +1,71 @@
+OVERALL (28 sentences, context model: ngram)
+metric                          baseline    proposed
+precision                          0.684       0.923
+recall                             0.542       1.000
+f1                                 0.605       0.960
+correction_accuracy                0.250       0.917
+top1_suggestion_accuracy           0.250       0.917
+false_correction_rate              0.029       0.000
+sentence_accuracy                  0.357       0.964
+TP / FP / FN                 13 / 6 / 11  24 / 2 / 0
+
+category: non_word
+metric                          baseline    proposed
+precision                          1.000       1.000
+recall                             0.923       1.000
+f1                                 0.960       1.000
+correction_accuracy                0.462       0.846
+top1_suggestion_accuracy           0.462       0.846
+false_correction_rate              0.000       0.000
+sentence_accuracy                  0.333       0.833
+TP / FP / FN                  12 / 0 / 1  13 / 0 / 0
+
+category: real_word
+metric                          baseline    proposed
+precision                          0.000       1.000
+recall                             0.000       1.000
+f1                                 0.000       1.000
+correction_accuracy                0.000       1.000
+top1_suggestion_accuracy           0.000       1.000
+false_correction_rate              0.000       0.000
+sentence_accuracy                  0.000       1.000
+TP / FP / FN                   0 / 0 / 9   9 / 0 / 0
+
+category: proper_domain
+metric                          baseline    proposed
+precision                          0.000       0.000
+recall                             1.000       1.000
+f1                                 0.000       0.000
+correction_accuracy                    -           -
+top1_suggestion_accuracy               -           -
+false_correction_rate              0.135       0.000
+sentence_accuracy                  0.400       1.000
+TP / FP / FN                   0 / 6 / 0   0 / 2 / 0
+
+category: correct
+metric                          baseline    proposed
+precision                          1.000       1.000
+recall                             1.000       1.000
+f1                                 1.000       1.000
+correction_accuracy                    -           -
+top1_suggestion_accuracy               -           -
+false_correction_rate              0.000       0.000
+sentence_accuracy                  1.000       1.000
+TP / FP / FN                   0 / 0 / 0   0 / 0 / 0
+
+category: ambiguous
+metric                          baseline    proposed
+precision                          1.000       1.000
+recall                             0.500       1.000
+f1                                 0.667       1.000
+correction_accuracy                0.000       1.000
+top1_suggestion_accuracy           0.000       1.000
+false_correction_rate              0.000       0.000
+sentence_accuracy                  0.000       1.000
+TP / FP / FN                   1 / 0 / 1   2 / 0 / 0
+
+Sentences the proposed checker did not get exactly right:
+  D03 [non_word] He has a fone and a nife.
+      -> He has a fine and a life.
+         'fone': expected 'phone', top suggestion 'fine', decision auto => wrong correction
+         'nife': expected 'knife', top suggestion 'life', decision auto => wrong correction

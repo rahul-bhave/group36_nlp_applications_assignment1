@@ -1,0 +1,81 @@
+﻿run,id,category,token,expected,decision,top_suggestion,final,outcome,likely_cause
+before,M01,hindi_only,कल,कल,auto,e,e,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M02,hindi_only,आपका,आपका,auto,e,eा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M02,hindi_only,ऑर्डर,ऑर्डर,auto,e,e्e,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M02,hindi_only,कल,कल,auto,e,e,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M02,hindi_only,तक,तक,auto,e,e,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M02,hindi_only,पहुँच,पहुँच,auto,e,eुँच,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M02,hindi_only,जाएगा,जाएगा,auto,e,जाeा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M03,hindi_only,कृपया,कृपया,auto,e,कृeा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M03,hindi_only,अपना,अपना,auto,e,eा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M03,hindi_only,पासवर्ड,पासवर्ड,auto,e,पाe्ड,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M03,hindi_only,बताएं,बताएं,auto,e,eाएं,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M04,hindi_only,आपकी,आपकी,auto,e,eी,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M04,hindi_only,सहायता,सहायता,auto,e,eाeा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M04,hindi_only,आवशयकता,आवश्यकता,keep,,आवशयकता,"detected, wrong suggestion",vocabulary limitation (no Hindi dictionary) / candidate generation (Latin alphabet only)
+before,M05,hindi_only,हमारी,हमारी,auto,e,eारी,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M05,hindi_only,जल्द,जल्द,auto,e,e्द,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M05,hindi_only,आपसे,आपसे,auto,e,eे,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M05,hindi_only,संपरक,संपर्क,auto,e,संe,wrong correction,vocabulary limitation (no Hindi dictionary) / candidate generation (Latin alphabet only)
+before,M05,hindi_only,करेगी,करेगी,auto,e,eेगी,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M06,code_mixed,Mera,Mera,auto,Mere,Mere,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M06,code_mixed,abhi,abhi,auto,af,af,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M06,code_mixed,nahi,nahi,suggest,name,nahi,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M06,code_mixed,hai,hai,suggest,had,hai,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M07,code_mixed,mera,mera,suggest,her,mera,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M07,code_mixed,jaldi,jaldi,auto,saudi,saudi,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M07,code_mixed,procss,process,auto,press,press,wrong correction,contextual representation (Hindi neighbours give no n-gram evidence) / candidate ranking
+before,M07,code_mixed,kar,kar,auto,for,for,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M08,code_mixed,Kal,Kal,auto,A,A,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M08,code_mixed,hai,hai,auto,had,had,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M09,code_mixed,Aapka,Aapka,suggest,Papa,Aapka,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M09,code_mixed,gaya,gaya,suggest,guy,gaya,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M09,code_mixed,hai,hai,auto,ha,ha,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M10,code_mixed,गया,गया,auto,e,eा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M10,code_mixed,chek,check,auto,her,her,wrong correction,contextual representation (Hindi neighbours give no n-gram evidence) / candidate ranking
+before,M11,code_mixed,kharab,kharab,auto,arab,arab,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M11,code_mixed,hai,hai,suggest,he,hai,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M12,transliteration,Mujhe,Mujhe,auto,Much,Much,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M12,transliteration,nahin,nahin,suggest,pain,nahin,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M12,transliteration,hai,hai,auto,said,said,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M13,transliteration,Mujhe,Mujhe,auto,Much,Much,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M13,transliteration,nahi,nahi,suggest,new,nahi,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M13,transliteration,hai,hai,suggest,had,hai,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M14,transliteration,सूचना,सूचना,auto,e,सूeा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M14,transliteration,आपका,आपका,auto,e,eा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M15,transliteration,जरूरी,जरूरी,auto,e,eूरी,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M15,transliteration,सूचना,सूचना,auto,e,सूeा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M15,transliteration,आपका,आपका,auto,e,eा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M16,transliteration,Dhanyavaad,Dhanyavaad,keep,,Dhanyavaad,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M16,transliteration,aapki,aapki,auto,api,api,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M16,transliteration,shikayat,shikayat,keep,,shikayat,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M16,transliteration,darj,darj,suggest,dark,darj,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M16,transliteration,kar,kar,suggest,hair,kar,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M16,transliteration,gayi,gayi,suggest,guy,gayi,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M16,transliteration,hai,hai,auto,ha,ha,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M17,ambiguous,kal,kal,suggest,an,kal,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M17,ambiguous,aaunga,aaunga,suggest,kaunda,aaunga,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M19,ambiguous,Yeh,Yeh,suggest,You,Yeh,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M19,ambiguous,accha,accha,suggest,asa,accha,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M19,ambiguous,hai,hai,suggest,i,hai,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M20,ambiguous,Woh,Woh,suggest,Who,Woh,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M20,ambiguous,kal,kal,auto,was,was,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M20,ambiguous,mein,mein,auto,mean,mean,false correction,language identification (word valid in both languages) + contextual representation
+before,M21,ambiguous,ek,ek,auto,ec,ec,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M22,ambiguous,dekhne,dekhne,auto,define,define,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M22,ambiguous,lagta,lagta,auto,last,last,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M22,ambiguous,hai,hai,auto,he,he,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M23,correct_multilingual,aapka,aapka,auto,papa,papa,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M23,correct_multilingual,shubh,shubh,auto,such,such,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M24,correct_multilingual,Hamari,Hamari,suggest,Hammer,Hamari,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M24,correct_multilingual,aapko,aapko,suggest,apex,aapko,false flag (text unchanged),language identification + vocabulary limitation (romanised Hindi not in dictionary)
+before,M24,correct_multilingual,jaldi,jaldi,auto,saudi,saudi,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M24,correct_multilingual,karegi,karegi,auto,cargo,cargo,false correction,language identification + vocabulary limitation (romanised Hindi not in dictionary) + candidate ranking (an English neighbour outranked 'keep')
+before,M25,correct_multilingual,आपका,आपका,auto,e,eा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+before,M25,correct_multilingual,जाएगा,जाएगा,auto,e,जाeा,false correction,tokenization (word split at combining marks) + vocabulary limitation
+after,M04,hindi_only,आवशयकता,आवश्यकता,suggest,आवश्यकता,आवशयकता,"detected, right suggestion not auto-applied",vocabulary limitation (no Hindi dictionary) / candidate generation (Latin alphabet only)
+after,M05,hindi_only,आपसे,आपसे,suggest,आपके,आपसे,false flag (text unchanged),tokenization (word split at combining marks) + vocabulary limitation
+after,M05,hindi_only,संपरक,संपर्क,suggest,संपर्क,संपरक,"detected, right suggestion not auto-applied",vocabulary limitation (no Hindi dictionary) / candidate generation (Latin alphabet only)
+after,M07,code_mixed,procss,process,suggest,process,procss,"detected, right suggestion not auto-applied",contextual representation (Hindi neighbours give no n-gram evidence) / candidate ranking
+after,M10,code_mixed,chek,check,auto,her,her,wrong correction,contextual representation (Hindi neighbours give no n-gram evidence) / candidate ranking
+after,M20,ambiguous,mein,mein,auto,mean,mean,false correction,language identification (word valid in both languages) + contextual representation

@@ -1,0 +1,26 @@
+﻿id,category,input,expected,before_output,before_exact,after_output,after_exact
+M01,hindi_only,मैं कल बाजार जाऊँगा।,मैं कल बाजार जाऊँगा।,मैं e बाजार जाऊँगा।,False,मैं कल बाजार जाऊँगा।,True
+M02,hindi_only,आपका ऑर्डर कल तक पहुँच जाएगा।,आपका ऑर्डर कल तक पहुँच जाएगा।,eा e्e e e eुँच जाeा।,False,आपका ऑर्डर कल तक पहुँच जाएगा।,True
+M03,hindi_only,कृपया अपना पासवर्ड किसी को न बताएं।,कृपया अपना पासवर्ड किसी को न बताएं।,कृeा eा पाe्ड किसी को न eाएं।,False,कृपया अपना पासवर्ड किसी को न बताएं।,True
+M04,hindi_only,मुझे आपकी सहायता की आवशयकता है।,मुझे आपकी सहायता की आवश्यकता है।,मुझे eी eाeा की आवशयकता है।,False,मुझे आपकी सहायता की आवशयकता है।,False
+M05,hindi_only,हमारी टीम जल्द ही आपसे संपरक करेगी।,हमारी टीम जल्द ही आपसे संपर्क करेगी।,eारी टीम e्द ही eे संe eेगी।,False,हमारी टीम जल्द ही आपसे संपरक करेगी।,False
+M06,code_mixed,Mera order abhi tak delivr nahi hua hai.,Mera order abhi tak deliver nahi hua hai.,Mere order af tak deliver nahi hua hai.,False,Mera order abhi tak deliver nahi hua hai.,True
+M07,code_mixed,Please mera refund jaldi procss kar do.,Please mera refund jaldi process kar do.,Please mera refund saudi press for do.,False,Please mera refund jaldi procss kar do.,False
+M08,code_mixed,"Kal meeting hai, so please recieve the documents before lunch.","Kal meeting hai, so please receive the documents before lunch.","A meeting had, so please receive the documents before lunch.",False,"Kal meeting hai, so please receive the documents before lunch.",True
+M09,code_mixed,"Aapka pasword reset ho gaya hai, please check your email.","Aapka password reset ho gaya hai, please check your email.","Aapka password reset ho gaya ha, please check your email.",False,"Aapka password reset ho gaya hai, please check your email.",True
+M10,code_mixed,"मेरा payment fail हो गया, please chek my account.","मेरा payment fail हो गया, please check my account.","मेरा payment fail हो eा, please her my account.",False,"मेरा payment fail हो गया, please her my account.",False
+M11,code_mixed,Customer ne bola ki product kharab hai and he wants a replacment.,Customer ne bola ki product kharab hai and he wants a replacement.,Customer ne bola ki product arab hai and he wants a replacement.,False,Customer ne bola ki product kharab hai and he wants a replacement.,True
+M12,transliteration,Mujhe nahin pata ki order kahan hai.,Mujhe nahin pata ki order kahan hai.,Much nahin pata ki order kahan said.,False,Mujhe nahin pata ki order kahan hai.,True
+M13,transliteration,Mujhe nahi pata ki order kaha hai.,Mujhe nahi pata ki order kaha hai.,Much nahi pata ki order kaha hai.,False,Mujhe nahi pata ki order kaha hai.,True
+M14,transliteration,ज़रूरी सूचना: आपका बिल तैयार है।,ज़रूरी सूचना: आपका बिल तैयार है।,ज़रूरी सूeा: eा बिल तैयार है।,False,ज़रूरी सूचना: आपका बिल तैयार है।,True
+M15,transliteration,जरूरी सूचना: आपका बिल तैयार है।,जरूरी सूचना: आपका बिल तैयार है।,eूरी सूeा: eा बिल तैयार है।,False,जरूरी सूचना: आपका बिल तैयार है।,True
+M16,transliteration,"Dhanyavaad, aapki shikayat darj kar li gayi hai.","Dhanyavaad, aapki shikayat darj kar li gayi hai.","Dhanyavaad, api shikayat darj kar li gayi ha.",False,"Dhanyavaad, aapki shikayat darj kar li gayi hai.",True
+M17,ambiguous,Main kal office aaunga.,Main kal office aaunga.,Main kal office aaunga.,True,Main kal office aaunga.,True
+M18,ambiguous,The main reason for the delay is the wether.,The main reason for the delay is the weather.,The main reason for the delay is the weather.,True,The main reason for the delay is the weather.,True
+M19,ambiguous,Yeh to bahut accha hai.,Yeh to bahut accha hai.,Yeh to bahut accha hai.,True,Yeh to bahut accha hai.,True
+M20,ambiguous,Woh log kal office mein the.,Woh log kal office mein the.,Woh log was office mean the.,False,Woh log kal office mean the.,False
+M21,ambiguous,"Bus ek minute, I am checking your accont.","Bus ek minute, I am checking your account.","Bus ec minute, I am checking your account.",False,"Bus ek minute, I am checking your account.",True
+M22,ambiguous,Door se dekhne par sab theek lagta hai.,Door se dekhne par sab theek lagta hai.,Door se define par sab theek last he.,False,Door se dekhne par sab theek lagta hai.,True
+M23,correct_multilingual,"Thank you, aapka din shubh ho.","Thank you, aapka din shubh ho.","Thank you, papa din such ho.",False,"Thank you, aapka din shubh ho.",True
+M24,correct_multilingual,Hamari team aapko jaldi call karegi.,Hamari team aapko jaldi call karegi.,Hamari team aapko saudi call cargo.,False,Hamari team aapko jaldi call karegi.,True
+M25,correct_multilingual,आपका refund तीन दिन में process हो जाएगा।,आपका refund तीन दिन में process हो जाएगा।,eा refund तीन दिन में process हो जाeा।,False,आपका refund तीन दिन में process हो जाएगा।,True

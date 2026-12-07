@@ -1,0 +1,8 @@
+[ranking weights] best objective=1.8767  w_edit=5.0, w_phonetic=3.0, w_context=1.5
+    F1=0.96 correction_acc=0.9167 FCR=0.0
+[real-word priors] best objective=1.8767  rw_prior_confusion=2.0, rw_prior_edit=5.0, rw_prior_rare=1.0
+    F1=0.96 correction_acc=0.9167 FCR=0.0
+[decision thresholds] best objective=1.8767  auto_confidence=0.6, rw_auto_margin=3.0, rw_flag_margin=1.0
+    F1=0.96 correction_acc=0.9167 FCR=0.0
+final config: {"max_edit_distance": 2, "max_phonetic_distance": 3, "max_candidates": 6, "w_edit": 5.0, "w_phonetic": 3.0, "w_first_letter": 1.0, "w_context": 1.5, "bigram_lambda": 0.8, "auto_confidence": 0.6, "min_confidence": 0.25, "sentence_start_confidence": 0.9, "rw_prior_confusion": 2.0, "rw_prior_edit": 5.0, "rw_prior_rare": 1.0, "rw_flag_margin": 1.0, "rw_auto_margin": 3.0, "rw_min_evidence": 2, "rw_min_candidate_count": 20}
+written: /home/claude/spellcheck_app/results/tuning_log_ngram.json

@@ -1,0 +1,4 @@
+# The application needs only Flask - no model downloads at run time.
+Flask>=3.0
+# Only needed to REBUILD data/lm/ with scripts/build_language_model.py
+nltk>=3.9
