@@ -11,7 +11,7 @@ Requires Python 3.9 or newer. The application needs **no internet and no model d
 the language model is shipped in `data/lm/`.
 
 ```bash
-cd spellcheck_app
+cd group36_nlp_applications_assignment1
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
