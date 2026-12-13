@@ -1,3 +1,0 @@
-# Optional: enables the BERT masked-language-model context scorer.
-torch>=2.2
-transformers>=4.40
