@@ -48,7 +48,7 @@ Individual steps:
 ## 3. Layout
 
 ```
-app.py                     Flask backend (/, /api/check, /api/final, /api/status)
+app.py                     Flask backend (/, /api/check, /api/final, /api/dictionary, /api/status)
 templates/index.html       front end (HTML)
 static/app.js, style.css   front end (JavaScript, CSS)
 spellcheck/

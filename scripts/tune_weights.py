@@ -66,7 +66,7 @@ def main() -> None:
     with open(out, "w", encoding="utf-8") as f:
         json.dump({"final_config": best, "stages": log}, f, indent=2)
     print("final config:", json.dumps(best))
-    print("written:", out)
+    print("written:", os.path.relpath(out, ROOT))
 
 
 if __name__ == "__main__":

@@ -6,7 +6,7 @@ import unittest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from spellcheck import BaselineChecker, SpellChecker          # noqa: E402
-from spellcheck.distance import levenshtein, weighted_damerau  # noqa: E402
+from spellcheck.distance import edit_types, levenshtein, weighted_damerau  # noqa: E402
 from spellcheck.phonetic import sounds_like                    # noqa: E402
 from spellcheck.tokenizer import tokenize                      # noqa: E402
 
@@ -27,6 +27,7 @@ class EngineTests(unittest.TestCase):
             cost, ops = weighted_damerau(typo, targets[typo])
             self.assertEqual(len(ops), 1, typo)
             self.assertLessEqual(cost, 1.0)
+            self.assertEqual(edit_types(ops), [f"{kind} error"], typo)
 
     def test_distances_and_phonetics(self):
         self.assertEqual(levenshtein("kitten", "sitting"), 3)
